@@ -1,0 +1,96 @@
+eval_cases:
+  - id: "eval_001"
+    question: "What does 2 CFR § 25.205 say about noncompliance?"
+    expected_status: "success"
+    expected_sections: ["25.205"]
+    expected_keywords_in_answer: ["noncompliance", "UEI"]
+    expected_citation_pattern: "2 CFR § 25\\.205"
+    category: "exact_lookup"
+
+  - id: "eval_002"
+    question: "What is the purpose of 2 CFR § 25.100?"
+    expected_status: "success"
+    expected_sections: ["25.100"]
+    expected_keywords_in_answer: ["purpose", "unique entity identifier", "SAM"]
+    expected_citation_pattern: "2 CFR § 25\\.100"
+    category: "purpose"
+
+  - id: "eval_003"
+    question: "What does 1 CFR § 2.5 say the Office publishes?"
+    expected_status: "success"
+    expected_sections: ["2.5"]
+    expected_keywords_in_answer: ["publish", "Federal Register"]
+    expected_citation_pattern: "1 CFR § 2\\.5"
+    category: "exact_lookup"
+
+  - id: "eval_004"
+    question: "Where can the public inspect filed documents under 1 CFR Part 3?"
+    expected_status: "success"
+    expected_sections: ["3.1", "3.2"]
+    expected_keywords_in_answer: ["inspection", "public"]
+    expected_citation_pattern: "1 CFR (§ )?3\\."
+    category: "exact_lookup"
+
+  - id: "eval_005"
+    question: "What is the definition of 'Document' under 1 CFR § 1.1?"
+    expected_status: "success"
+    expected_sections: ["1.1"]
+    expected_keywords_in_answer: ["document", "definition"]
+    expected_citation_pattern: "1 CFR § 1\\.1"
+    category: "definition"
+
+  - id: "eval_006"
+    question: "Who sits on the Administrative Committee of the Federal Register?"
+    expected_status: "success"
+    expected_sections: ["1.2", "1.3"]
+    expected_keywords_in_answer: ["committee", "Archivist"]
+    expected_citation_pattern: "1 CFR § 1\\.[23]"
+    category: "exact_lookup"
+
+  - id: "eval_007"
+    question: "Under what conditions can a Federal agency exempt an entity from SAM.gov registration?"
+    expected_status: "success"
+    expected_sections: ["25.205", "25.200"]
+    expected_keywords_in_answer: ["exemption", "registration", "SAM"]
+    expected_citation_pattern: "2 CFR § 25\\.20[05]"
+    category: "exact_lookup"
+
+  - id: "eval_008"
+    question: "What are the requirements for subrecipients under 2 CFR Part 25?"
+    expected_status: "success"
+    expected_sections: ["25.200", "25.205", "25.300"]
+    expected_keywords_in_answer: ["subrecipient", "unique entity identifier"]
+    expected_citation_pattern: "2 CFR (§ )?25\\."
+    category: "broad"
+
+  - id: "eval_009"
+    question: "What does this regulation require?"
+    expected_status: "ambiguous_question"
+    expected_sections: []
+    expected_keywords_in_answer: []
+    expected_citation_pattern: ""
+    category: "failure_mode"
+
+  - id: "eval_010"
+    question: "Does the CFR define criminal penalties for noncompliance?"
+    expected_status: "insufficient_evidence"
+    expected_sections: []
+    expected_keywords_in_answer: []
+    expected_citation_pattern: ""
+    category: "failure_mode"
+
+  - id: "eval_011"
+    question: "Tell me about federal regulations"
+    expected_status: "ambiguous_question"
+    expected_sections: []
+    expected_keywords_in_answer: []
+    expected_citation_pattern: ""
+    category: "failure_mode"
+
+  - id: "eval_012"
+    question: "What is the definition of Federal financial assistance under 2 CFR § 25.400?"
+    expected_status: "success"
+    expected_sections: ["25.400"]
+    expected_keywords_in_answer: ["Federal financial assistance", "definition"]
+    expected_citation_pattern: "2 CFR § 25\\.400"
+    category: "definition"

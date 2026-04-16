@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+
+  /* Markdown content styling */
+  .prose h1 { @apply text-2xl font-bold mb-4 mt-6; }
+  .prose h2 { @apply text-xl font-semibold mb-3 mt-5; }
+  .prose h3 { @apply text-lg font-semibold mb-2 mt-4; }
+  .prose p { @apply mb-3 leading-relaxed; }
+  .prose ul { @apply list-disc pl-6 mb-3; }
+  .prose ol { @apply list-decimal pl-6 mb-3; }
+  .prose li { @apply mb-1; }
+  .prose blockquote {
+    @apply border-l-4 border-blue-300 pl-4 italic text-gray-600 my-3;
+  }
+  .prose code {
+    @apply bg-gray-100 rounded px-1.5 py-0.5 text-sm font-mono;
+  }
+  .prose pre {
+    @apply bg-gray-800 text-gray-100 rounded-lg p-4 overflow-x-auto my-3;
+  }
+  .prose pre code {
+    @apply bg-transparent p-0;
+  }
+  .prose strong { @apply font-semibold; }
+  .prose a { @apply text-blue-600 underline hover:text-blue-800; }
+}
+
+@layer components {
+  .sidebar {
+    @apply w-64 bg-gray-900 text-gray-100 min-h-screen flex flex-col;
+  }
+
+  .sidebar-link {
+    @apply flex items-center gap-3 px-4 py-2.5 text-sm text-gray-300
+           hover:bg-gray-800 hover:text-white rounded-md mx-2 transition-colors;
+  }
+
+  .sidebar-link.active {
+    @apply bg-blue-600 text-white;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 text-white px-5 py-2.5 rounded-lg font-medium
+           hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500
+           focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed
+           transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-gray-700 px-4 py-2 rounded-lg font-medium border
+           border-gray-300 hover:bg-gray-50 focus:outline-none focus:ring-2
+           focus:ring-blue-500 focus:ring-offset-2 transition-colors;
+  }
+
+  .card {
+    @apply bg-white rounded-xl border border-gray-200 shadow-sm;
+  }
+
+  .input-field {
+    @apply w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm
+           focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500
+           placeholder-gray-400 transition-colors;
+  }
+}

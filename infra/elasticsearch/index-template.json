@@ -1,0 +1,75 @@
+{
+  "index_patterns": ["legal_chunks*"],
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0,
+      "analysis": {
+        "analyzer": {
+          "default": {
+            "type": "english"
+          }
+        }
+      }
+    },
+    "mappings": {
+      "properties": {
+        "text": {
+          "type": "text",
+          "analyzer": "english"
+        },
+        "embedding": {
+          "type": "dense_vector",
+          "dims": 1536,
+          "index": true,
+          "similarity": "cosine"
+        },
+        "chunk_id": {
+          "type": "keyword"
+        },
+        "document_id": {
+          "type": "keyword"
+        },
+        "source_filename": {
+          "type": "keyword"
+        },
+        "parent_section_id": {
+          "type": "keyword"
+        },
+        "title_year": {
+          "type": "integer"
+        },
+        "title_number": {
+          "type": "integer"
+        },
+        "part": {
+          "type": "keyword"
+        },
+        "subpart": {
+          "type": "keyword"
+        },
+        "section": {
+          "type": "keyword"
+        },
+        "appendix": {
+          "type": "keyword"
+        },
+        "page_start": {
+          "type": "integer"
+        },
+        "page_end": {
+          "type": "integer"
+        },
+        "citation_label": {
+          "type": "keyword"
+        },
+        "embedding_model": {
+          "type": "keyword"
+        },
+        "parser_version": {
+          "type": "keyword"
+        }
+      }
+    }
+  }
+}
